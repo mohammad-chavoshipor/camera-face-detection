@@ -82,7 +82,7 @@ export default function BiometricRecorder() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-900 p-6">
+    <div className="min-h-screen flex items-center w-full justify-center bg-red-900 p-6">
       <Card className="w-full max-w-lg shadow-2xl rounded-2xl">
         <CardContent className="flex flex-col items-center justify-center w-full space-y-4 p-6">
           <Webcam
